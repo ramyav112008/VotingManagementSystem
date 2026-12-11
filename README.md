@@ -171,4 +171,33 @@ The project was developed as an educational demonstration and is not intended fo
 
 **Development Environment:** Visual Studio Code
 
-**Data Storage:** Java File Handling
+**Data Storage:** Java File Handling 
+
+**output and screenshots:**
+
+**program execution:**
+ <img width="954" height="545" alt="programexecution" src="https://github.com/user-attachments/assets/030b3198-5a3f-4b7d-9c34-f3c84375fe08" />
+
+**voter registration:**
+<img width="505" height="545" alt="program output1" src="https://github.com/user-attachments/assets/298e735b-7337-4481-b7a2-0857b202f268" />  
+
+**voter login:**
+<img width="489" height="539" alt="program output2" src="https://github.com/user-attachments/assets/31d90705-ab66-424d-abaf-93e91cb16403" />
+
+**admin login:**
+<img width="485" height="431" alt="program output3" src="https://github.com/user-attachments/assets/b1007aef-a774-4dbe-a05e-d731fe51ab75" />
+
+**candidate list:**
+<img width="493" height="421" alt="program output 4" src="https://github.com/user-attachments/assets/deec8a78-239b-45d9-8ece-f257784839d2" />
+
+**vote casting:**
+<img width="472" height="551" alt="program output5" src="https://github.com/user-attachments/assets/722f8248-e735-43fd-9823-b17d4142c446" />
+
+**election result:**
+<img width="484" height="548" alt="program output6" src="https://github.com/user-attachments/assets/77a50dbe-87f0-4c5d-b845-b243e5423443" />
+
+
+
+
+
+
